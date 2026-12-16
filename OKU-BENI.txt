@@ -1,0 +1,18 @@
+KLIPHVAD v1.0 - Reels -> 3 dakikalik YouTube Shorts (Android)
+==============================================================
+Kurulum: KlipHvad-v1.0.apk dosyasini telefona at ve ac (bilinmeyen kaynaklara izin ver).
+
+Ilk kullanim:
+ 1. "Sec" -> indirdigin Reels'lerin klasorunu sec (bir kere).
+ 2. "Shorts yap" ya da Otomatik mod acikken uygulamayi acman yeterli.
+ 3. Ilk seferde Danca ses modeli indirilir (~250 MB, Wi-Fi onerilir). Sonra internetsiz calisir.
+ 4. Shorts'lar galeride Movies/KlipHvad klasorune kaydedilir. "YouTube'a" butonuyla paylas.
+
+Ne yapar: Danca konusmayi yaziya cevirir, ayni konudaki Reels'leri gruplar,
+en ilginc anlari (kanca + kapanis) secer, 1080x1920 kurgular, Danca kelime kelime altyazi,
+her videoda farkli muzik. Calisirken ekran acik kalir - sarja tak.
+
+Ayarlar: uzunluk (3:00/2:00/1:00), seferde 10/20/40 video, altyazi rengi, muzik
+(otomatik / kendi muzik klasorun / yok), tanima kalitesi, konu ayirma.
+
+Kaynak kod: KlipHvad-kaynak.zip (imza anahtari ayri: kliphvad.jks, sifre kliphvad123)
