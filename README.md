@@ -10,4 +10,4 @@ App that turned Danish Instagram Reels into ~3-minute YouTube Shorts automatical
 ## Handover documentation
 Start with **AI_HANDOVER.md**. Also: PROJECT_STATUS.md · ARCHITECTURE.md · BUILD_INSTRUCTIONS.md · TESTING.md · DEVELOPMENT_GUIDE.md · ROADMAP.md · CHANGELOG.md · CONTRIBUTING.md.
 
-Licence: all rights reserved by the owner (FenerHotspur). Private repository.
+Licence: all rights reserved by the owner (FenerHotspur). Public repository.
